@@ -1,0 +1,1 @@
+![](file:///C:/VS-TUL/sem-2/uml.png)
