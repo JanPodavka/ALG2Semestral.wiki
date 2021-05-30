@@ -1,1 +1,1 @@
-![](file:///C:/VS-TUL/sem-2/uml.png)
+![](https://github.com/JanPodavka/ALG2Semestral/blob/main/uml.png)
