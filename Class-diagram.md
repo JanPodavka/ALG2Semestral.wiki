@@ -1,1 +1,1 @@
-![](https://github.com/JanPodavka/ALG2Semestral/blob/main/main/Photo/uml.png)
+![](https://github.com/JanPodavka/ALG2Semestral/blob/main/Photo/uml.png)
