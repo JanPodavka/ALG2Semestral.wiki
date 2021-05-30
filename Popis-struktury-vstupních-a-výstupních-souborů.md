@@ -2,6 +2,6 @@
 
 ***
 Název soubour        formát
-Netflix_titles.csv - show_id;type;title;date_added;release_year;duration;listed_in (Tento soubor je potřeba pro funčknost programu)
-usernameDTB.csv    - index;type;name;watched;rating;duration;genre
-usersDB.csv        - name;password (heslo je uloženo zašifrované a před čtením je potřeba jej zase dešifrovat)
+* Netflix_titles.csv - show_id;type;title;date_added;release_year;duration;listed_in (Tento soubor je potřeba pro funčknost programu)
+* usernameDTB.csv    - index;type;name;watched;rating;duration;genre
+* usersDB.csv        - name;password (heslo je uloženo zašifrované a před čtením je potřeba jej zase dešifrovat)
