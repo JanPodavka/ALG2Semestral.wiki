@@ -1,4 +1,4 @@
 ***
 # Film database
 ***
-__Autor: Jan podávka
+_Autor: Jan podávka_
