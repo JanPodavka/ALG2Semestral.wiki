@@ -11,4 +11,4 @@
 * Prvně převedu String zpět pomocá Base 64 decodéru na 16b pole. - 4.řádek
 * To pomocí metody decrypt převedu zpět na původní slovo (heslo) 5-řádek
 
-![](https://github.com/JanPodavka/ALG2Semestral/blob/main/encryptionPNG.png)
+![](https://github.com/JanPodavka/ALG2Semestral/blob/main/Photo/encryptionPNG.png)
