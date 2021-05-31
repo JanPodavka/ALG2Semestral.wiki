@@ -1,0 +1,1 @@
+Autor: Jan Podávak
