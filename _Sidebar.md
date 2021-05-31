@@ -7,3 +7,5 @@
 * [Struktura I/O](https://github.com/JanPodavka/ALG2Semestral/wiki/Popis-struktury-vstupn%C3%ADch-a-v%C3%BDstupn%C3%ADch-soubor%C5%AF#popis-struktury-vstupn%C3%ADch-a-v%C3%BDstupn%C3%ADch-soubor%C5%AF)
 > Externí knihovna
 * [Popis externí knihovny](https://github.com/JanPodavka/ALG2Semestral/wiki/Popis-extern%C3%AD-knihovny)
+> Ukázka UI
+[UI](https://github.com/JanPodavka/ALG2Semestral/wiki/Program-UI-flow)
