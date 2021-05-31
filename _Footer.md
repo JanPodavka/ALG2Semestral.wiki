@@ -1,1 +1,1 @@
-Autor: Jan Podávak
+Autor: Jan Podávka
