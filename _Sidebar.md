@@ -8,4 +8,4 @@
 > Externí knihovna
 * [Popis externí knihovny](https://github.com/JanPodavka/ALG2Semestral/wiki/Popis-extern%C3%AD-knihovny)
 > Ukázka UI
-[UI](https://github.com/JanPodavka/ALG2Semestral/wiki/Program-UI-flow)
+* [UI](https://github.com/JanPodavka/ALG2Semestral/wiki/Program-UI-flow)
