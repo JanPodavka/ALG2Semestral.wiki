@@ -7,7 +7,7 @@ Název souboru a jeho formát:
 * >usernameDTB.csv    - index;type;name;watched;rating;duration;genre
 ![](https://github.com/JanPodavka/ALG2Semestral/blob/main/Photo/ownDTB.png)
 
-* >usersDB.csv        - name;password (heslo je uloženo zašifrované a před čtením je potřeba jej zase dešifrovat)
+* >usersDTB.csv        - name;password (heslo je uloženo zašifrované a před čtením je potřeba jej zase dešifrovat)
 ![](https://github.com/JanPodavka/ALG2Semestral/blob/main/Photo/usersdtb.png)
 
 Jednotlivé položky v souboru musí být odděleny ;
